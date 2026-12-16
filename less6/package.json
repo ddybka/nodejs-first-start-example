@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-lesson-6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express API с разделением на слои",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
